@@ -73,7 +73,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #08343d}button:focus-
 <div><h2 id="premio" tabindex="-1">Ganhaste 2 noites de hotel e spa!</h2>
 <p class="onde"><b>Santana Hotel &amp; Spa</b>Vila do Conde, 4 estrelas</p>
 <p>Vais ficar de molho. É oferta minha, só falta apareceres.</p></div>
-<div class="foto"><img src="hotel.jpg" style="object-position:38% 50%" alt="Vista aérea do Santana Hotel &amp; Spa junto ao rio Ave"><span>O teu quartel-general</span></div>
+<div class="foto"><img src="mascaras.jpg" alt="Selfie a dois com máscaras faciais postas"><span>Estágio de spa: concluído</span></div>
 </div>
 <div class="agua">
 <svg viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30Q75 0 150 30T300 30T450 30T600 30T750 30T900 30T1050 30T1200 30V80H0z" fill="#0c6f7d"/></svg>
@@ -102,12 +102,15 @@ dt{font-size:14px}dd{margin:0;font-weight:700;font-size:18px;line-height:1.3}
 #hotel{background:#fff}
 #hotel>.in>p{font-size:19px;margin-top:14px;max-width:36em}
 .spa{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:36px}
+.spa figure:first-child{grid-column:1/-1}
 .spa svg,.spa img{display:block;width:100%;height:clamp(230px,30vw,330px);border-radius:14px;object-fit:cover}
+.spa figure:first-child svg,.spa figure:first-child img{height:clamp(240px,38vw,430px)}
 @media(max-width:640px){.spa{grid-template-columns:1fr}}
 </style>
 <section id="hotel"><div class="in"><h2>É aqui que vais ficar de molho</h2>
 <p>O Santana Hotel &amp; Spa fica num monte em Vila do Conde, com vista para o rio Ave. O acesso ao spa está incluído.</p>
 <div class="spa">
+<figure><img src="hotel.jpg" alt="Vista aérea do Santana Hotel &amp; Spa junto ao rio Ave"><figcaption><h3>O teu quartel-general</h3><p>Rio à frente, mar ao fundo e zero obrigações à volta.</p></figcaption></figure>
 <figure><img src="piscina.jpg" alt="Piscina interior à noite, com jatos de água e teto estrelado"><figcaption><h3>Piscina interior aquecida</h3><p>Ribamar tem o mar. Esta não te congela os tornozelos.</p></figcaption></figure>
 <figure><img src="jacuzzi.jpg" alt="Jacuzzi com janelas para as árvores"><figcaption><h3>Jacuzzi</h3><p>Uma sopa em que o ingrediente principal és tu.</p></figcaption></figure>
 <figure><img src="vista.jpg" alt="Piscina de dia, com espreguiçadeiras junto às janelas"><figcaption><h3>Espreguiçadeiras</h3><p>Para descansares de teres estado a descansar.</p></figcaption></figure>
